@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Products version="1.1">
+  <Product id="abb.robotics.robotos" name="RobotOS" version="18.1.0+48" versionName="18.1.0" installPath="C:/Users/Acer/AppData/Local/ABB/RobotWare/RobotOS_18.1.0" productMediaPath="C:/Users/Acer/AppData/Local/ABB/RobotWare/RobotOS_18.1.0/RobotOS_18.1.0" manifestFile="abb.robotics.robotos.rmf" installationTime="2026-05-12 11:08:00"/>
+  <Product id="abb.robotics.robotcontrol" name="RobotControl" version="7.21.0+229" versionName="7.21.0" installPath="C:/Users/Acer/AppData/Local/ABB/RobotWare/RobotControl_7.21.0" productMediaPath="C:/Users/Acer/AppData/Local/ABB/RobotWare/RobotControl_7.21.0/RobotControl_7.21.0" manifestFile="abb.robotics.robotcontrol.rmf" installationTime="2026-05-12 11:08:00"/>
+  <Product id="abb.robotics.robots" name="Robots" version="1.21.0+42" versionName="1.21.0" installPath="C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0" productMediaPath="C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0/Robots_1.21.0" manifestFile="abb.robotics.robots.rmf" installationTime="2026-05-12 11:08:00"/>
+</Products>

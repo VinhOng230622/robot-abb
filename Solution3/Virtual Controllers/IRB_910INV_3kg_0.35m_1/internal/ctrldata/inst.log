@@ -1,0 +1,153 @@
+#######  Log open at 26-05-12 11:05:16 SE Asia Standard Time +0700 #######
+26-05-12 11:05:16	DpManagerUtility.cpp,586,[INFO]:	[1] Added 'C:\ProgramData\ABB\DistributionPackages\ABB.RobotWare-7.21.0\RobotPackages\RobotWareInstaller_1.23.0/abb.robotics.robotwareinstaller.rmf' to cache.
+26-05-12 11:05:16	DpManagerRWI.cpp,662,[INFO]:	Current RWI versionName: '1.23.0'
+26-05-12 11:05:16	DpManagerRWI.cpp,673,[INFO]:	Current RWI version detail '1.23.0+132'
+26-05-12 11:05:16	Startup.cpp,752,[INFO]:	Current RWI: 1.23.0+132, 1.23.0, 64-bit
+26-05-12 11:05:16	ControllerProperties.cpp,256,[WARN]:	Failed to open file 'C:/Users/Acer/My Drive/BAC AU/robot abb/Solution3/Virtual Controllers/IRB_910INV_3kg_0.35m_1/internal/ctrldata/controller_properties.txt'
+26-05-12 11:05:16	ControllerProperties.cpp,188,[WARN]:	Previous controller properties file is not present or cannot be loaded.
+26-05-12 11:05:16	Startup.cpp,769,[INFO]:	Controller Id: VIRTUAL_CONTROLLER
+26-05-12 11:05:16	ControllerProperties.cpp,883,[WARN]:	ControllerProperties::GetProperty could not find: controller_name
+26-05-12 11:05:16	Startup.cpp,771,[INFO]:	Controller Name: VIRTUAL_CONTROLLER
+26-05-12 11:05:16	DpManagerSysInstall.cpp,1149,[INFO]:	Starting SystemInstallImp::InitInstallation()...
+26-05-12 11:05:16	DpManagerSystemCommon.cpp,2421,[INFO]:	Package version check for HW Platform completed. No problem found. current HWPlatform: vc, required pkg ver = 1 
+26-05-12 11:05:16	DpManagerSysInstall.cpp,844,[INFO]:	Match type 3, installation type 1, m_ctrl = '', rootPath = C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1, systemPath = 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Systems/IRB_910INV_3kg_0.35m_1'.
+26-05-12 11:05:16	DpManagerSysInstall.cpp,1323,[INFO]:	Handling license files for installation.
+26-05-12 11:05:16	DpManagerSysInstall.cpp,2090,[INFO]:	Load all included license files from system.
+26-05-12 11:05:16	ControllerManagerUtility.cpp,673,[INFO]:	'C:/Users/Acer/My Drive/BAC AU/robot abb/Solution3/Virtual Controllers/IRB_910INV_3kg_0.35m_1/internal/temp/INSTALLTEMP/LICENSE/virtual.abb.robotics.robotcontrol.rlf' is not encrypted. 
+26-05-12 11:05:16	DpManagerSysInstall.cpp,2488,[INFO]:	Controller '' found, additional files path= ''.
+26-05-12 11:05:16	ControllerManagerUtility.cpp,1240,[ERROR]:	Controller name not valid against regular expression. 
+26-05-12 11:05:16	DpManagerUtility.cpp,586,[INFO]:	[1] Added 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/RobotControl_7.21.0/abb.robotics.robotcontrol.rmf' to cache.
+26-05-12 11:05:16	DpManagerSysInstall.cpp,2332,[INFO]:	Path = 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/RobotControl_7.21.0', manifestfile = 'abb.robotics.robotcontrol.rmf'.
+26-05-12 11:05:16	DpManagerUtility.cpp,586,[INFO]:	[2] Added 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/RobotOS_18.1.0/abb.robotics.robotos.rmf' to cache.
+26-05-12 11:05:16	DpManagerSysInstall.cpp,2332,[INFO]:	Path = 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/RobotOS_18.1.0', manifestfile = 'abb.robotics.robotos.rmf'.
+26-05-12 11:05:16	DpManagerUtility.cpp,586,[INFO]:	[3] Added 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.rmf' to cache.
+26-05-12 11:05:16	DpManagerSysInstall.cpp,2332,[INFO]:	Path = 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0', manifestfile = 'abb.robotics.robots.rmf'.
+26-05-12 11:05:16	DpManagerSystemCommon.cpp,1336,[INFO]:	New dependency: RobotOS, min:18.1.0, max:18.99999999.99999999.
+26-05-12 11:05:16	DpManagerSystemCommon.cpp,1336,[INFO]:	New dependency: RobotWareInstallationUtilities, min:1.23.0, max:1.99999999.99999999.
+26-05-12 11:05:16	DpManagerSystemCommon.cpp,2251,[INFO]:	current version 7.21.0+229 support trial license: yes
+26-05-12 11:05:16	DpManagerSystemCommon.cpp,1336,[INFO]:	New dependency: RobotWareInstallationUtilities, min:1.23.0, max:1.99999999.99999999.
+26-05-12 11:05:16	DpManagerSystemCommon.cpp,1250,[INFO]:	Using default hwplatform for AddIns: '*'.
+26-05-12 11:05:16	DpManagerSystemCommon.cpp,1336,[INFO]:	New dependency: RobotControl, min:7.1.0-225.Internal, max:7.99999999.99999999.
+26-05-12 11:05:16	ControllerProperties.cpp,883,[WARN]:	ControllerProperties::GetProperty could not find: enable_trial_license
+26-05-12 11:05:16	ControllerManagerUtility.cpp,673,[INFO]:	'C:/Users/Acer/My Drive/BAC AU/robot abb/Solution3/Virtual Controllers/IRB_910INV_3kg_0.35m_1/internal/temp/INSTALLTEMP/LICENSE/virtual.abb.robotics.robotcontrol.rlf' is not encrypted. 
+26-05-12 11:05:16	DpManagerSystemCommon.cpp,910,[INFO]:	Not able to get OR dependencies for feature 'abb.robotics.robotcontrol.drivesystems.drive.dc430a6.du430a6.dm430a2' in product 'RobotControl'.
+26-05-12 11:05:16	DpManagerUtility.cpp,658,[INFO]:	Validate manifest 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/RobotControl_7.21.0/abb.robotics.robotcontrol.rmf'
+26-05-12 11:05:16	DpManagerUtility.cpp,720,[INFO]:	Validate all .rpk files.
+26-05-12 11:05:17	DpManagerUtility.cpp,658,[INFO]:	Validate manifest 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/RobotOS_18.1.0/abb.robotics.robotos.rmf'
+26-05-12 11:05:17	DpManagerUtility.cpp,720,[INFO]:	Validate all .rpk files.
+26-05-12 11:05:17	DpManagerUtility.cpp,658,[INFO]:	Validate manifest 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.rmf'
+26-05-12 11:05:17	DpManagerUtility.cpp,720,[INFO]:	Validate all .rpk files.
+26-05-12 11:05:18	DpManagerUtility.cpp,586,[INFO]:	[4] Added 'C:\ProgramData\ABB\DistributionPackages\ABB.RobotWare-7.21.0\RobotPackages\RobotWareInstaller_1.23.0/abb.robotics.robotwareinstaller.rmf' to cache.
+26-05-12 11:05:18	DpManagerRWI.cpp,662,[INFO]:	Current RWI versionName: '1.23.0'
+26-05-12 11:05:18	DpManagerRWI.cpp,673,[INFO]:	Current RWI version detail '1.23.0+132'
+26-05-12 11:05:18	DpManagerRWI.cpp,662,[INFO]:	Current RWI versionName: '1.23.0'
+26-05-12 11:05:18	DpManagerRWI.cpp,673,[INFO]:	Current RWI version detail '1.23.0+132'
+26-05-12 11:05:18	DpManagerSystemCommon.cpp,2354,[INFO]:	Product HW platform compatibility check done.
+26-05-12 11:05:18	DpManagerSystemCommon.cpp,190,[INFO]:	Starting resolve dependencies. Current platform is 'vc', nr of products is 3.
+26-05-12 11:05:18	DpManagerSystemCommon.cpp,238,[INFO]:	Added RobotOS, version '18.1.0+48'. Number of products left is 2.
+26-05-12 11:05:18	DpManagerSystemCommon.cpp,278,[INFO]:	Dependency check to RobotOS.
+26-05-12 11:05:18	DpManagerSystemCommon.cpp,355,[INFO]:	Add product RobotControl. Nr of products left is 1.
+26-05-12 11:05:18	DpManagerSystemCommon.cpp,366,[INFO]:	Add all products that have only one dependency and it is RobotControl.
+26-05-12 11:05:18	DpManagerSystemCommon.cpp,384,[INFO]:	Only dependency on RobotControl. Add product 'Robots' to the sorted List.
+26-05-12 11:05:18	DpManagerSystemCommon.cpp,397,[INFO]:	No more products left to check dependency.
+26-05-12 11:05:18	DpManagerSystemCommon.cpp,505,[INFO]:	Done resolving dependencies, status = 0.
+26-05-12 11:05:18	DpManagerSysInstall.cpp,1426,[INFO]:	Product root dir path 'C:/Users/Acer/AppData/Local/ABB/RobotWare'.
+26-05-12 11:05:18	DpManagerSysInstall.cpp,1447,[INFO]:	Install product 'RobotOS' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/RobotOS_18.1.0'.
+26-05-12 11:05:18	DpManagerSysInstall.cpp,1463,[INFO]:	Product 'RobotOS' is already installed.
+26-05-12 11:05:18	DpManagerSysInstall.cpp,1447,[INFO]:	Install product 'RobotControl' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/RobotControl_7.21.0'.
+26-05-12 11:05:18	DpManagerSysInstall.cpp,1463,[INFO]:	Product 'RobotControl' is already installed.
+26-05-12 11:05:18	DpManagerSysInstall.cpp,1447,[INFO]:	Install product 'Robots' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0'.
+26-05-12 11:05:18	DpManagerUtility.cpp,883,[INFO]:	Getting all rpk packages from 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.rmf'
+26-05-12 11:05:18	DpManagerUtility.cpp,912,[INFO]:	Adding rpk with correct platform to Rpk List. Packages: 52.
+26-05-12 11:05:18	DpManagerUtility.cpp,940,[INFO]:	Number of rpk packages in 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.rmf' is 52, unpack to destination 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0'. 
+26-05-12 11:05:18	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 1 of 52.
+26-05-12 11:05:19	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb140.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 11840.000 KB, status: 0, time: 0 s, 434.042 ms, speed: 27278.465 KB/s
+26-05-12 11:05:19	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 2 of 52.
+26-05-12 11:05:20	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb360.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 25440.000 KB, status: 0, time: 0 s, 836.724 ms, speed: 30404.291 KB/s
+26-05-12 11:05:20	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 3 of 52.
+26-05-12 11:05:20	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb365.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 5260.000 KB, status: 0, time: 0 s, 258.973 ms, speed: 20310.998 KB/s
+26-05-12 11:05:20	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 4 of 52.
+26-05-12 11:05:20	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.hrb365.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 2690.000 KB, status: 0, time: 0 s, 123.443 ms, speed: 21791.434 KB/s
+26-05-12 11:05:20	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 5 of 52.
+26-05-12 11:05:20	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb390.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 7940.000 KB, status: 0, time: 0 s, 214.117 ms, speed: 37082.527 KB/s
+26-05-12 11:05:20	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 6 of 52.
+26-05-12 11:05:21	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb460.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 1200.000 KB, status: 0, time: 0 s, 304.189 ms, speed: 3944.916 KB/s
+26-05-12 11:05:21	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 7 of 52.
+26-05-12 11:05:23	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb660.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 1560.000 KB, status: 0, time: 2 s, 104.624 ms, speed: 741.225 KB/s
+26-05-12 11:05:23	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 8 of 52.
+26-05-12 11:05:23	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb760.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 2340.000 KB, status: 0, time: 0 s, 270.181 ms, speed: 8660.860 KB/s
+26-05-12 11:05:23	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 9 of 52.
+26-05-12 11:05:23	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb910.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 3260.000 KB, status: 0, time: 0 s, 235.810 ms, speed: 13824.689 KB/s
+26-05-12 11:05:23	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 10 of 52.
+26-05-12 11:05:26	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb920.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 10260.000 KB, status: 0, time: 2 s, 733.998 ms, speed: 3752.746 KB/s
+26-05-12 11:05:26	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 11 of 52.
+26-05-12 11:05:28	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb930.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 4590.000 KB, status: 0, time: 1 s, 572.905 ms, speed: 2918.167 KB/s
+26-05-12 11:05:28	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 12 of 52.
+26-05-12 11:05:28	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb1010.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 2360.000 KB, status: 0, time: 0 s, 293.117 ms, speed: 8051.392 KB/s
+26-05-12 11:05:28	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 13 of 52.
+26-05-12 11:05:29	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb1090.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 2960.000 KB, status: 0, time: 0 s, 794.440 ms, speed: 3725.895 KB/s
+26-05-12 11:05:29	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 14 of 52.
+26-05-12 11:05:29	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb1100.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 12540.000 KB, status: 0, time: 0 s, 856.176 ms, speed: 14646.521 KB/s
+26-05-12 11:05:29	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 15 of 52.
+26-05-12 11:05:33	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb1200.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 29530.000 KB, status: 0, time: 3 s, 210.302 ms, speed: 9198.511 KB/s
+26-05-12 11:05:33	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 16 of 52.
+26-05-12 11:05:34	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb1300.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 25460.000 KB, status: 0, time: 1 s, 591.700 ms, speed: 15995.477 KB/s
+26-05-12 11:05:34	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 17 of 52.
+26-05-12 11:05:35	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb1500.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 3220.000 KB, status: 0, time: 0 s, 277.105 ms, speed: 11620.144 KB/s
+26-05-12 11:05:35	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 18 of 52.
+26-05-12 11:05:35	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb1600.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 7460.000 KB, status: 0, time: 0 s, 537.540 ms, speed: 13878.038 KB/s
+26-05-12 11:05:35	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 19 of 52.
+26-05-12 11:05:35	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.crb1810.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 3420.000 KB, status: 0, time: 0 s, 148.106 ms, speed: 23091.568 KB/s
+26-05-12 11:05:35	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 20 of 52.
+26-05-12 11:05:36	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.crb1820.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 5160.000 KB, status: 0, time: 0 s, 253.689 ms, speed: 20339.865 KB/s
+26-05-12 11:05:36	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 21 of 52.
+26-05-12 11:05:36	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.crb1910.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 3420.000 KB, status: 0, time: 0 s, 155.262 ms, speed: 22027.283 KB/s
+26-05-12 11:05:36	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 22 of 52.
+26-05-12 11:05:36	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.crb1920.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 5160.000 KB, status: 0, time: 0 s, 252.628 ms, speed: 20425.289 KB/s
+26-05-12 11:05:36	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 23 of 52.
+26-05-12 11:05:36	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb2400.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 2420.000 KB, status: 0, time: 0 s, 313.341 ms, speed: 7723.215 KB/s
+26-05-12 11:05:36	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 24 of 52.
+26-05-12 11:05:37	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb2600.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 16690.000 KB, status: 0, time: 1 s, 209.183 ms, speed: 13802.708 KB/s
+26-05-12 11:05:37	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 25 of 52.
+26-05-12 11:05:38	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb4400.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 2450.000 KB, status: 0, time: 0 s, 251.813 ms, speed: 9729.442 KB/s
+26-05-12 11:05:38	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 26 of 52.
+26-05-12 11:05:39	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb4600.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 19880.000 KB, status: 0, time: 1 s, 2.815 ms, speed: 19824.195 KB/s
+26-05-12 11:05:39	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 27 of 52.
+26-05-12 11:05:39	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb5710.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 12240.000 KB, status: 0, time: 0 s, 703.086 ms, speed: 17408.965 KB/s
+26-05-12 11:05:39	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 28 of 52.
+26-05-12 11:05:40	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb5720.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 12310.000 KB, status: 0, time: 0 s, 516.834 ms, speed: 23818.094 KB/s
+26-05-12 11:05:40	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 29 of 52.
+26-05-12 11:05:40	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb6600.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 2120.000 KB, status: 0, time: 0 s, 150.920 ms, speed: 14047.177 KB/s
+26-05-12 11:05:40	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 30 of 52.
+26-05-12 11:05:40	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb6620.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 820.000 KB, status: 0, time: 0 s, 85.160 ms, speed: 9628.934 KB/s
+26-05-12 11:05:40	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 31 of 52.
+26-05-12 11:05:41	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb6640.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 24550.000 KB, status: 0, time: 1 s, 21.936 ms, speed: 24023.031 KB/s
+26-05-12 11:05:41	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 32 of 52.
+26-05-12 11:05:42	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb6650.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 5020.000 KB, status: 0, time: 0 s, 349.286 ms, speed: 14372.176 KB/s
+26-05-12 11:05:42	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 33 of 52.
+26-05-12 11:05:42	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb6660.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 2650.000 KB, status: 0, time: 0 s, 189.659 ms, speed: 13972.445 KB/s
+26-05-12 11:05:42	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 34 of 52.
+26-05-12 11:05:44	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb6700.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 37840.000 KB, status: 0, time: 2 s, 153.609 ms, speed: 17570.508 KB/s
+26-05-12 11:05:44	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 35 of 52.
+26-05-12 11:05:44	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb6710.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 11410.000 KB, status: 0, time: 0 s, 505.183 ms, speed: 22585.873 KB/s
+26-05-12 11:05:44	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 36 of 52.
+26-05-12 11:05:45	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb6720.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 20370.000 KB, status: 0, time: 0 s, 798.123 ms, speed: 25522.381 KB/s
+26-05-12 11:05:45	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 37 of 52.
+26-05-12 11:05:46	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb6730.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 30100.000 KB, status: 0, time: 1 s, 21.442 ms, speed: 29468.143 KB/s
+26-05-12 11:05:46	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 38 of 52.
+26-05-12 11:05:47	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb6730S.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 19710.000 KB, status: 0, time: 0 s, 778.666 ms, speed: 25312.521 KB/s
+26-05-12 11:05:47	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 39 of 52.
+26-05-12 11:05:48	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb6740.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 20220.000 KB, status: 0, time: 1 s, 133.721 ms, speed: 17835.076 KB/s
+26-05-12 11:05:48	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 40 of 52.
+26-05-12 11:05:49	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb6750S.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 20390.000 KB, status: 0, time: 0 s, 796.912 ms, speed: 25586.262 KB/s
+26-05-12 11:05:49	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 41 of 52.
+26-05-12 11:05:49	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb6760.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 1, size: 6290.000 KB, status: 0, time: 0 s, 260.013 ms, speed: 24191.098 KB/s
+26-05-12 11:05:49	DpManagerSysInstall.cpp,1893,[INFO]:	Product 3 of 3 'Robots', package 42 of 52.
+26-05-12 11:05:50	D:\a\_work\15\s\RWCompression\FileUtil.h,264,[ERROR]:	Failed at writing file.26-05-12 11:05:50	unrpk.cpp,104,[ERROR]:	unpacker.StreamContent(buf, sz = 1024) failed status = -3997;
+26-05-12 11:05:50	unrpk.cpp,237,[INFO]:	Unpack file 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.robots.irb7710.rpk' to 'C:/Users/Acer/AppData/Local/ABB/RobotWare/Robots_1.21.0', payloads: 0, size: 27560.000 KB, status: -3997, time: 1 s, 8.759 ms, speed: 27320.697 KB/s
+26-05-12 11:05:50	DpManagerUtility.cpp,962,[ERROR]:	Failed to unpack all packages, status = -3997.
+26-05-12 11:05:50	DpManagerUtility.cpp,969,[INFO]:	Product unpacking from 'C:\Users\Acer\AppData\Local\Temp\tmpB4BB.tmp\IRB_910INV_3kg_0.35m_1/Products/Robots_1.21.0/abb.robotics.robots.rmf', time: 32 sec. 
+26-05-12 11:05:50	DpManagerSysInstall.cpp,1501,[ERROR]:	Error occurred when reading information from system_manifest.xml, status = -1.
+26-05-12 11:05:50	DpManagerSysInstall.cpp,1265,[INFO]:	Installation has been finished, status = -106.
+26-05-12 11:05:50	DpManagerSysInstall.cpp,1266,[INFO]:	Clean up the temporary files.
+26-05-12 11:05:50	VCInstaller.cpp,648,[INFO]:	No HW settings file used.
